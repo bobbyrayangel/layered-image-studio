@@ -1,0 +1,54 @@
+LAYERED IMAGE STUDIO - SINGLE USER LICENSE
+
+Copyright (c) 2026 Bobby Angel (HappyStruct Software Solutions). All rights reserved.
+
+"The Software" means the files in this package: SKILL.md, the scripts, the guide,
+the README, the tests and any other file included.
+
+1. LICENSE GRANT
+When you buy or are given the Software, you get a personal, non-exclusive,
+non-transferable license to use it, and to change it for your own use, for your own
+work and for your clients' projects.
+
+2. WHAT YOU MAY NOT DO
+You may not:
+  a. share, give away, sell, resell, rent, sublicense or upload the Software, or a
+     changed copy of it, for other people to get;
+  b. include the Software in another product that you sell or share as a skill,
+     plugin, template or code library;
+  c. remove this license or the copyright line.
+Images and videos that you make with the Software are yours to use, under the terms
+of the services that made them (see section 4).
+
+3. MARKETPLACE PURCHASES
+If you got the Software through a marketplace, that marketplace's terms also apply.
+Where they differ from this license, the marketplace's terms control for that purchase.
+
+4. THIRD-PARTY SERVICES
+The Software calls Google's Gemini API with YOUR OWN API key. You must accept and follow
+Google's terms and policies, including the Generative AI Prohibited Use Policy. You pay
+all charges from Google. The author does not control Google's services, prices, model
+names or availability, and is not responsible if they change. The Software is not made,
+sold or endorsed by Google. "Gemini" and "Nano Banana" are Google's names.
+
+5. YOUR CONTENT AND USE
+You are responsible for the images you put in and the results you make. Use only images
+you have the right to use. Do not use the Software to make illegal, deceptive or harmful
+content, or images of real people without their consent where consent is needed.
+You must be 18 or older to use the Software.
+
+6. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NON-INFRINGEMENT. THE AUTHOR DOES NOT PROMISE THAT RESULTS WILL BE ACCURATE, COMPLETE
+OR FREE OF ERRORS.
+
+7. LIMIT OF LIABILITY
+TO THE FULLEST EXTENT THE LAW PERMITS, THE AUTHOR IS NOT LIABLE FOR ANY INDIRECT,
+INCIDENTAL, SPECIAL OR CONSEQUENTIAL DAMAGES, OR FOR LOST PROFITS, DATA OR API CHARGES,
+FROM THE USE OF OR INABILITY TO USE THE SOFTWARE. THE AUTHOR'S TOTAL LIABILITY IS LIMITED
+TO THE AMOUNT YOU PAID FOR THE SOFTWARE.
+
+8. END OF LICENSE
+This license ends at once if you break any of its terms. When it ends, you must stop using
+the Software and delete all copies. Sections 4 to 7 stay in force after it ends.

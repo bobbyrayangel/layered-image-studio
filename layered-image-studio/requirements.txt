@@ -1,0 +1,8 @@
+# Needed for nb3.py (Google's official Gemini library; the developer guide asks for 3.8.0 or newer)
+google-genai>=3.8.0
+# Needed for depth_stack.py
+pillow>=10.0
+# Needed only for MP4 output from depth_stack.py
+numpy>=1.26
+imageio>=2.34
+imageio-ffmpeg>=0.5
